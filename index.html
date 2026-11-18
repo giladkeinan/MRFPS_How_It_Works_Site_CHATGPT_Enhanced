@@ -5,6 +5,18 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>כך זה עובד | MRFPS</title>
+    <script>
+        /* =====================================================================
+           כתובת דף המשנה "עקרונות ולוגיקת הפעולה של המודל" ב-Google Sites
+           הדבק את הכתובת המלאה בין המירכאות, לדוגמה:
+           const PRINCIPLES_URL = "https://sites.google.com/view/improving-the-readiness/%D7%91%D7%99%D7%AA/%D7%9B%D7%9A-%D7%96%D7%94-%D7%A2%D7%95%D7%91%D7%93/%D7%A2%D7%A7%D7%A8%D7%95%D7%A0%D7%95%D7%AA-%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%A7%D7%AA-%D7%94%D7%A4%D7%A2%D7%95%D7%9C%D7%94-%D7%A9%D7%9C-%D7%94%D7%9E%D7%95%D7%93%D7%9C";
+           כל הכפתורים בדף מתעדכנים אוטומטית לפי הכתובת הזו.
+           ===================================================================== */
+        const PRINCIPLES_URL = "https://sites.google.com/view/improving-the-readiness/%D7%91%D7%99%D7%AA/%D7%9B%D7%9A-%D7%96%D7%94-%D7%A2%D7%95%D7%91%D7%93/%D7%A2%D7%A7%D7%A8%D7%95%D7%A0%D7%95%D7%AA-%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%A7%D7%AA-%D7%94%D7%A4%D7%A2%D7%95%D7%9C%D7%94-%D7%A9%D7%9C-%D7%94%D7%9E%D7%95%D7%93%D7%9C";
+        /* "_top" = מעבר באותה לשונית (מתאים לקוד שמוטמע ב-Google Sites)
+           "_blank" = פתיחה בלשונית חדשה */
+        const PRINCIPLES_TARGET = "https://sites.google.com/view/improving-the-readiness/%D7%91%D7%99%D7%AA/%D7%9B%D7%9A-%D7%96%D7%94-%D7%A2%D7%95%D7%91%D7%93/%D7%A2%D7%A7%D7%A8%D7%95%D7%A0%D7%95%D7%AA-%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%A7%D7%AA-%D7%94%D7%A4%D7%A2%D7%95%D7%9C%D7%94-%D7%A9%D7%9C-%D7%94%D7%9E%D7%95%D7%93%D7%9C_top";
+    </script>
     <style>
         * {
             box-sizing: border-box
@@ -194,6 +206,22 @@
             background: #104d65
         }
 
+        .next.secondary {
+            background: #fff;
+            color: #176483;
+            border: 1px solid #176483;
+            margin-left: 8px
+        }
+
+        .next.secondary:hover {
+            background: #eaf3f9
+        }
+
+        a.link-pending {
+            opacity: .55;
+            cursor: not-allowed
+        }
+
         .note {
             border-right: 4px solid #d49b35;
             background: #fff9e9;
@@ -287,10 +315,10 @@
         <h1>כך זה עובד</h1>
         <p>מסלול חקירה היררכי של תשע השכבות, המנגנונים הרוחביים ומחזור המוכנות המתמשך.</p>
     </header>
-    <nav aria-label="ניווט בדפי כך זה עובד"><a class="active" href="index.html">מבט־על</a><a class=""
-            href="define.html">הגדרת המוכנות</a><a class="" href="evidence.html">מציאות וראיות</a><a class=""
-            href="intelligence.html">גילוי, חיזוי ואתגור</a><a class="" href="action.html">פעולה, אימות והדגמה</a><a
-            href="explorer.html"
+    <nav aria-label="ניווט בדפי כך זה עובד"><a class="active" href="index.html">מבט־על</a><a class="" href="#"
+            data-link="principles">עקרונות ולוגיקת הפעולה</a><a class="" href="define.html">הגדרת המוכנות</a><a class=""
+            href="evidence.html">מציאות וראיות</a><a class="" href="intelligence.html">גילוי, חיזוי ואתגור</a><a
+            class="" href="action.html">פעולה, אימות והדגמה</a><a href="explorer.html"
             style="background:#e6f4f7;border:1px solid #96c4d1;padding:7px 13px;border-radius:10px;color:#13516c;text-decoration:none">מעבדת
             חקירה</a></nav>
     <main>
@@ -300,6 +328,7 @@
                 אתגר באמצעות תרחישים ⇐ החלט ופעל ⇐ אמת את השיפור ⇐ עדכן את המוכנות.</p>
             <p class="note">המסלול שלהלן הוא דרך כניסה נוחה למודל. במערכת עצמה זרימת המידע אינה חד־כיוונית: ראיה חדשה,
                 שינוי במצב או ממצא יכולים להפעיל מחדש כל שלב רלוונטי.</p>
+            <a class="next" href="#" data-link="principles">עקרונות ולוגיקת הפעולה של המודל ←</a>
         </section>
         <section class="panel">
             <h2>תשע שאלות העבודה</h2>
@@ -341,10 +370,29 @@
                 <p>Human & Organizational Layer, Human–AI Interaction, Governance & Guardrails קובעות מי מוסמך לפרש,
                     לאשר, לערער, להחליט, לבצע ולתת דין וחשבון. AI recommends — Human decides.</p>
             </details>
-        </section><a class="next" href="define.html">התחל בהגדרת המוכנות ←</a>
+        </section><a class="next secondary" href="#" data-link="principles">קודם: עקרונות ולוגיקת הפעולה ←</a><a
+            class="next" href="define.html">התחל בהגדרת המוכנות ←</a>
     </main>
     <footer>MRFPS · מדריך המחשה של ארכיטקטורת המודל · הדוגמאות אינן נתוני ארגון אמיתי. התוכן מבוסס על מסמכי המודל
         ב־Google Drive; מבנה ההצגה והדוגמאות עובדו לצורכי הנגשה.</footer>
+    <script>
+        /* חיבור כל הכפתורים המסומנים data-link="principles" לכתובת שהוגדרה בראש הקובץ */
+        document.addEventListener('DOMContentLoaded', () => {
+            const url = (typeof PRINCIPLES_URL === 'string') ? PRINCIPLES_URL.trim() : '';
+            document.querySelectorAll('[data-link="principles"]').forEach(a => {
+                if (url) {
+                    a.href = url;
+                    a.target = PRINCIPLES_TARGET || '_top';
+                    a.rel = 'noopener';
+                } else {
+                    a.classList.add('link-pending');
+                    a.title = 'כתובת הדף טרם הוזנה';
+                    a.setAttribute('aria-disabled', 'true');
+                    a.addEventListener('click', e => e.preventDefault());
+                }
+            });
+        });
+    </script>
     <script>document.addEventListener('DOMContentLoaded', () => {document.querySelectorAll('[data-toggle]').forEach(b => b.addEventListener('click', () => {const all = b.dataset.toggle === 'open'; document.querySelectorAll('main details').forEach(d => d.open = all)})); const scenario = document.getElementById('scenario'); if (scenario) {const render = () => {let v = scenario.value; let r = document.getElementById('scenario-result'); let cases = {normal: ['מצב ייחוס', 'הארגון מדווח על כשירות, אך יש לוודא שהדרישות והראיות תקפות בתנאים המבצעיים.', '[הנחה] זמינות כוח האדם והתקשורת טרם אומתה.', '[המלצה] לבצע תרגיל ולאמת זמן תגובה בפועל.'], staff: ['פער כשירות אפשרי', 'ירידה בזמינות כוח אדם עשויה לפגוע ביכולת הקליטה ולהגביר עומס ועייפות.', '[היסק] היכולת עלולה להיפגע אם אין עתודה מתורגלת.', '[המלצה] לבדוק יתירות, הכשרות וכוננות באמצעות ראיות.'], network: ['תלות קריטית', 'תקלה בתקשורת עלולה להשפיע על תיאום, הקצאת משאבים והעברת מידע.', '[לא ידוע] האם קיים ערוץ חלופי שנבדק בתנאי עומס.', '[המלצה] להפעיל תרגיל תקשורת חלופית ולאמת את התוצאה.'], combined: ['שרשרת כשל אפשרית', 'מחסור בכוח אדם יחד עם כשל תקשורת עשויים ליצור השפעה מצטברת על משימה קריטית.', '[הנחה] שני הכשלים מתרחשים במקביל; זו סימולציה, לא תחזית.', '[המלצה] לבחון נקודת שבירה ולתעדף התערבות שמנתקת את שרשרת הכשל.']}; let a = cases[v]; r.innerHTML = '<strong>' + a[0] + '</strong><p>' + a[1] + '</p><p>' + a[2] + '</p><p>' + a[3] + '</p><small>דוגמה לימודית בלבד. אין כאן AI פעיל, חיזוי או בדיקת מוכנות אמיתית.</small>'}; scenario.addEventListener('change', render); render()} });</script>
 </body>
 
